@@ -1,0 +1,6 @@
+# M03 • QA_REPORT
+
+Phạm vi Play Mode qua Unity MCP. PASS dưới đây chỉ cho đường API và ảnh, chưa xác nhận click thật. Dùng file qa riêng.
+T01 PASS menu Game View. T02 PASS Begin. T03 T04 PASS hai biến thể. T05 PASS Continue giữ danh tính. T06 PASS Advance qua hồi ức, không đo timing tự chạy.
+T07 T08 BLOCKED không có driver điều khiển bàn phím chuột. T09 PASS ảnh E tại cửa. T10 T11 PASS raycast thực khi đặt vị trí bằng mã và gọi Act. T12 PASS màn kiểm tra, xoay zoom bằng tay NOT TESTED. T13 PASS Accept và nạp lại. T14 PASS kiểm tra tĩnh chỉ có 01 cho mở. T15 PASS raycast máy và phát phụ đề. T16 PASS đọc transcript sau hẹn hụt. T17 T18 PASS raycast điện thoại, kiểm tra lời anh và chị. T19 PASS tựa. T20 PASS ảnh sổ tay. T21 PASS thiếu file và JSON {} bị từ chối, phục hồi sau cửa, kiện, nhãn, băng và tựa. T22 PASS từ chối thêm trùng. T23 PASS hai đường kiểm tra hữu hạn, chưa bao phủ mọi thao tác. T24 PASS dấu Việt trong ảnh. T25 PASS Console cuối chạy không lỗi. T26 T27 PASS gọi hàm trên hai tuyến, nhảy qua thời gian chờ. Lúc reload Editor từng cảnh báo Deleting invalid font reference.
+Thử tay cần Play, Trò chơi mới, chọn và xác nhận, Enter qua ký ức, WASD và chuột tiếp cận cửa, E, nhìn xuống E, kéo và cuộn kiểm tra, mở 01, đọc nhãn, trở về bàn E máy băng rồi E điện thoại. Tab xem sổ. Thử Tiếp tục sau khi thoát.

@@ -52,3 +52,6 @@ Không thay scene/model, Unity version, render pipeline hoặc Input System; kh�
 
 ## Chapter 01 • Narrative Lock
 Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapter_01 gồm 14 tài liệu. Sửa giờ thu băng, tách giờ sao sổ và bổ sung nhân chứng giao sách. Mốc kế tiếp là thử nền tảng trong cảnh riêng.
+
+## M03 • 15/12/2026
+Office_Dev có bản thử mở đầu, hai tuyến qua API. Chưa nghiệm thu thao tác tay.

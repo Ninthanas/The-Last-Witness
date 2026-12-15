@@ -20,3 +20,6 @@ Chưa xác minh: rigs, skinned mesh, animation, texture baking, LOD và shader p
 
 Không chạy lại script audit vào file đã tồn tại. Mỗi lần test tạo thư mục phiên mới; so sánh bằng số đo và hash, không ghi đè production.
 
+
+## M03 • 15/12/2026
+VA98.blend xuất từng mesh theo mét với bake_space_transform, FBX_SCALE_UNITS, -Z/Y. Thư mục Resources/OfficeKit. Kiểm tra mặt trước trong Game View. Desk cũ vẫn dùng rotation riêng.

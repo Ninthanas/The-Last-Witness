@@ -1,0 +1,279 @@
+{
+  "lines": [
+    {
+      "id": "memory0",
+      "group": "memory",
+      "speaker": "Cha",
+      "vi": "Phong là gió. Con không nhìn thấy gió, nhưng con có thể nhìn thấy những gì nó để lại.",
+      "female": "Nguyệt là trăng. Ngay cả trong đêm tối nhất, vẫn có những thứ ánh trăng có thể soi sáng.",
+      "en": "",
+      "seconds": 5.666666666666667,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "memory1",
+      "group": "memory",
+      "speaker": "Cha",
+      "vi": "Còn Minh là sáng suốt.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "memory2",
+      "group": "memory",
+      "speaker": "Cha",
+      "vi": "Cha không mong con trở thành một người luôn đúng.",
+      "female": "",
+      "en": "",
+      "seconds": 3.2666666666666666,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "memory3",
+      "group": "memory",
+      "speaker": "Cha",
+      "vi": "Cha chỉ mong khi biết mình đã sai, con đủ can đảm để sửa chữa.",
+      "female": "",
+      "en": "",
+      "seconds": 4.133333333333334,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "memory4",
+      "group": "memory",
+      "speaker": "Con",
+      "vi": "Thế nếu người làm sai là cha thì sao?",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "memory5",
+      "group": "memory",
+      "speaker": "Cha",
+      "vi": "Thì con cũng không được ngoại lệ.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "memoryEnd"
+    },
+    {
+      "id": "tape6",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Có lẽ cháu không nhớ tôi.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape7",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Nhưng tôi nhớ cháu.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape8",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Lần cuối chúng ta gặp nhau, cháu mới lên tám.",
+      "female": "",
+      "en": "",
+      "seconds": 3.066666666666667,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape9",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Mười tám năm trước, chúng tôi đã để một người vô tội bị kết án.",
+      "female": "",
+      "en": "",
+      "seconds": 4.266666666666667,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape10",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Chín người đã làm chứng.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape11",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Chín lời khai.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape12",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Và tất cả đều sai.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape13",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Cha cháu biết điều đó.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape14",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Đêm nay, cháu có thể nhận được một cuộc gọi.",
+      "female": "",
+      "en": "",
+      "seconds": 3,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape15",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Một người đàn ông đã hứa sẽ mang đến cho tôi những tài liệu mà chúng tôi tìm kiếm suốt mười tám năm.",
+      "female": "",
+      "en": "",
+      "seconds": 6.733333333333333,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape16",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Ông ấy đã không đến.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape17",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Nếu người ta nói với cháu rằng ông ấy tự sát, đừng vội tin.",
+      "female": "",
+      "en": "",
+      "seconds": 4,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "tape18",
+      "group": "tape",
+      "speaker": "Băng ghi âm",
+      "vi": "Hãy tìm hiểu xem ông ấy định nói ra điều gì.",
+      "female": "",
+      "en": "",
+      "seconds": 3,
+      "audio": "",
+      "eventId": "tapeEnd"
+    },
+    {
+      "id": "call19",
+      "group": "call",
+      "speaker": "Khiêm",
+      "vi": "Anh Minh Phong? Xin lỗi vì gọi muộn. Có một vụ tử vong ở đường Hòa Bình. Cấp trên muốn anh trực tiếp phụ trách.",
+      "female": "Chị Minh Nguyệt? Xin lỗi vì gọi muộn. Có một vụ tử vong ở đường Hòa Bình. Cấp trên muốn chị trực tiếp phụ trách.",
+      "en": "",
+      "seconds": 7.4,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "call20",
+      "group": "call",
+      "speaker": "Tôi",
+      "vi": "Nạn nhân là ai?",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "call21",
+      "group": "call",
+      "speaker": "Khiêm",
+      "vi": "Thẩm Đức Viễn. Thẩm phán đã nghỉ hưu.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "call22",
+      "group": "call",
+      "speaker": "Tôi",
+      "vi": "Phong bì 01… Đúng tên, đúng ngày. Cả địa chỉ cũng trùng.",
+      "female": "",
+      "en": "",
+      "seconds": 3.7333333333333334,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "call23",
+      "group": "call",
+      "speaker": "Tôi",
+      "vi": "Ai báo án?",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "next"
+    },
+    {
+      "id": "call24",
+      "group": "call",
+      "speaker": "Khiêm",
+      "vi": "Chính ông ấy.",
+      "female": "",
+      "en": "",
+      "seconds": 2.5,
+      "audio": "",
+      "eventId": "callEnd"
+    }
+  ]
+}

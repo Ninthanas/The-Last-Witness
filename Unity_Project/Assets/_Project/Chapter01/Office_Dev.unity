@@ -161,6 +161,13 @@ MonoBehaviour:
     done: []
   data:
     entries: []
+  state: menu
+  step: 0
+  index: 0
+  lines: []
+  scriptBook: {fileID: 4900000, guid: 906190c8b9f0ccb42bfb74286e3c99d6, type: 3}
+  woman: 0
+  paused: 0
 --- !u!4 &755290113
 Transform:
   m_ObjectHideFlags: 0

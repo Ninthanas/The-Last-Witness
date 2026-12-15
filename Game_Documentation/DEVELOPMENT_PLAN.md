@@ -27,3 +27,6 @@ Rủi ro còn lại: local Git không bảo vệ mất ổ đĩa; chưa có remo
 
 ## Chapter 01 • Narrative Lock
 Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapter_01 gồm 14 tài liệu. Sửa giờ thu băng, tách giờ sao sổ và bổ sung nhân chứng giao sách. Mốc kế tiếp là thử nền tảng trong cảnh riêng.
+
+## M03 • 15/12/2026
+Kiểm tra phím, chuột, âm thanh và khả năng đọc ở nhiều tỷ lệ màn hình trước khi tích hợp cảnh kế.
