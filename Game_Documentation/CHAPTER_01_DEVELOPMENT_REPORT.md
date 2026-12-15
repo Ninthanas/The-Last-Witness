@@ -1,0 +1,3 @@
+# Bản thử đầu chương
+Từ dbe2437. Unity MCP tạo Office_Dev, Office.cs dựng phòng, menu, đối thoại điện thoại, nhật ký và âm báo. Walker.cs chịu trách nhiệm điều khiển và raycast. CaseData.cs lưu JSON và điều kiện. Office.json có 7 mục, chỉ bốn chứng cứ mở đầu. Hai lựa chọn điện thoại còn viết trong mã. Cassette là transcript, chưa thu giọng.
+Blender MCP dựng SM_Desk_Proxy từ năm khối hộp tự tạo, lưu Blender_Project và xuất FBX vào Chapter01. Vật liệu màu gán khi chạy. Mọi đồ vật còn là mẫu thử. Chưa dựng nhân vật hoặc cảnh sau. Tiếp theo kiểm tra tuyến tương tác bằng tay, đưa câu trả lời ra dữ liệu và hoàn thiện phản hồi nghe băng.

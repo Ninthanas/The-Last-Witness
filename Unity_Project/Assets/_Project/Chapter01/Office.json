@@ -1,0 +1,60 @@
+{
+  "entries": [
+    {
+      "id": "Door",
+      "title": "Cửa phòng",
+      "body": "Hành lang trống. Có một kiện giấy ngay trước cửa.",
+      "requires": "",
+      "evidence": "",
+      "female": ""
+    },
+    {
+      "id": "Parcel",
+      "title": "Kiện hàng",
+      "body": "Mười phong bì. Chỉ số 01 đã mở. Có một cuộn băng.",
+      "requires": "Door",
+      "evidence": "C01-E001",
+      "female": ""
+    },
+    {
+      "id": "Letter",
+      "title": "Phong bì 01",
+      "body": "Thẩm Đức Viễn • đường Hòa Bình • 12/11/1998",
+      "requires": "Parcel",
+      "evidence": "C01-E003",
+      "female": ""
+    },
+    {
+      "id": "Tape",
+      "title": "Máy cassette",
+      "body": "Đừng nghe nếu vẫn còn tin cha mình.\nCó lẽ cháu không nhớ tôi. Nhưng tôi nhớ cháu. Lần cuối chúng ta gặp nhau, cháu mới lên tám. Mười tám năm trước, chúng tôi đã để một người vô tội bị kết án. Chín người đã làm chứng. Chín lời khai. Và tất cả đều sai. Cha cháu biết điều đó. Đêm nay, cháu có thể nhận được một cuộc gọi. Một người đàn ông đã hứa sẽ mang đến cho tôi những tài liệu mà chúng tôi tìm kiếm suốt mười tám năm. Ông ấy đã không đến. Nếu người ta nói với cháu rằng ông ấy tự sát, đừng vội tin. Hãy tìm hiểu xem ông ấy định nói ra điều gì.",
+      "requires": "Letter",
+      "evidence": "C01-E002",
+      "female": ""
+    },
+    {
+      "id": "Phone",
+      "title": "Điện thoại",
+      "body": "Khiêm — Anh Minh Phong? Có một vụ tử vong ở đường Hòa Bình.",
+      "requires": "Tape",
+      "evidence": "C01-E004",
+      "female": "Khiêm — Chị Minh Nguyệt? Có một vụ tử vong ở đường Hòa Bình."
+    },
+    {
+      "id": "Photo",
+      "title": "Ảnh gia đình",
+      "body": "Cha và Phong • 1980",
+      "requires": "",
+      "evidence": "",
+      "female": "Cha và Nguyệt • 1980"
+    },
+    {
+      "id": "Desk",
+      "title": "Bàn gỗ",
+      "body": "Ảnh gia đình bên trái, máy băng ở giữa, điện thoại bên phải.",
+      "requires": "",
+      "evidence": "",
+      "female": ""
+    }
+  ]
+}
