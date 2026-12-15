@@ -23,3 +23,10 @@ Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapt
 
 ## M03 • 15/12/2026
 Thêm 14 mẫu VA98, menu, hồi ức, kiểm tra kiện, phụ đề, âm tổng hợp, nhật ký và kiểm tra bản lưu.
+
+## 15/12/2026 • M03.1
+
+- Giữ mốc trước sửa bằng tag checkpoint/m03-before-recovery. Lưu ảnh và dữ liệu trước tại e84fbb7.
+- a21708f sửa quyền điều khiển, tư thế sau nạp, tương tác, xem vật chứng, UI, âm thanh bước chân, nội thất và bóng trong Windows. Có cảnh cũ, FBX gốc và bộ Recovery riêng.
+- 66bdc7f bổ sung bì 01 đã mở, lịch và sổ độc lập, kịch bản kiểm tra qua Unity MCP và kết quả 1080p. Không thay phiên bản, pipeline, scene hoặc Input Manager. Không đưa build vào Git.
+- Thêm báo cáo kỹ thuật, QA, mỹ thuật và hiệu năng. Chưa xác nhận hết giật hoặc tự đi khi dùng thiết bị thật.

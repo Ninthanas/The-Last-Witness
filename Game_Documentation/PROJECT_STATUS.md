@@ -55,3 +55,9 @@ Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapt
 
 ## M03 • 15/12/2026
 Office_Dev có bản thử mở đầu, hai tuyến qua API. Chưa nghiệm thu thao tác tay.
+
+## M03.1 • 15/12/2026 • PARTIAL
+
+Đang ở feature/chapter-01, cảnh Office_Dev. Đã lưu mốc cũ a9557e2, số liệu gốc e84fbb7, bản phục hồi a21708f và kiểm tra vật chứng 66bdc7f. Windows Development tạo tại Builds/M031/LastWitness.exe. Giữ nguyên thư mục đi kèm khi chạy. Hai tuyến đã đến tựa chương bằng điều khiển mô phỏng. Chưa xác minh thao tác tay, chưa đạt mục tiêu mọi khung trong 16,67 ms và chưa có duyệt mỹ thuật. M04 chưa mở.
+
+[Kiểm tra kỹ thuật](MILESTONE_03_1_TECHNICAL_AUDIT.md) · [Hiệu năng](MILESTONE_03_1_PERFORMANCE_REPORT.md) · [So sánh hình ảnh](MILESTONE_03_1_ART_AUDIT.md) · [Kiểm thử và chạy thử](MILESTONE_03_1_QA_REPORT.md)

@@ -23,3 +23,11 @@ Không chạy lại script audit vào file đã tồn tại. Mỗi lần test t�
 
 ## M03 • 15/12/2026
 VA98.blend xuất từng mesh theo mét với bake_space_transform, FBX_SCALE_UNITS, -Z/Y. Thư mục Resources/OfficeKit. Kiểm tra mặt trước trong Game View. Desk cũ vẫn dùng rotation riêng.
+
+## M03.1 • Bộ phòng trực
+
+Blender_Project/Recovery/VA98_Recovery.blend chứa 15 mẫu. LetterOpen.blend là bản bì 01 mở riêng, thay Letter ở màn kiểm tra. Đối chiếu Geometry.json và LetterOpen.json, xuất từng FBX theo mét vào Exports. Trục Z Blender đổi thành Y trong Unity, trục dọc vật đặt ở đáy, cửa đặt gốc sát bản lề. Giữ nguyên tên slot VA_ để Surface.Slot gán vật liệu đúng.
+
+Unity_Project/Assets/_Project/Chapter01/Resources/Recovery chứa bản dùng trong game. Resources/Surfaces có 5 cặp albedo và normal, dùng hậu tố _N với importer Normal Map. Đặt vật bằng Interior.Model, ID bằng OfficeTarget và collider độc lập. Không sửa OfficeKit cũ. UV lặp có chồng lấp, chưa dùng cho lightmap. Khi thay mẫu, giữ .meta hiện hành và kiểm tra kích thước, UV, số tam giác, mặt trước, tia, pivot, ảnh Play Mode và bản Windows.
+
+Kiểm tra riêng VA98Contact.shader và ba vật liệu Relief, Rain, Bulb sau khi build, tránh mất alpha hoặc biến thể normal và emission ở Player. [Bằng chứng](MILESTONE_03_1_ART_AUDIT.md).

@@ -30,3 +30,10 @@ Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapt
 
 ## M03 • 15/12/2026
 Kiểm tra phím, chuột, âm thanh và khả năng đọc ở nhiều tỷ lệ màn hình trước khi tích hợp cảnh kế.
+
+## M03.1 • Điều kiện nghiệm thu còn mở
+
+1. Chạy bản 66bdc7f có hiển thị trên máy thật. Kiểm tra giữ và nhả W qua Tab, Esc, kiểm tra hiện vật và mất tiêu điểm. Đối chiếu chuột và tư thế sau Tiếp tục với [bài hồi quy](MILESTONE_03_1_QA_REPORT.md).
+2. Ghi CPU, GPU và I/O khi khựng trên Windows bằng Profiler. Tách thời gian trình bày khung, tạo vật chứng đầu tiên, ghi hồ sơ và shader. Yêu cầu tái hiện trước khi tối ưu tiếp.
+3. Hoàn thiện ảnh gia đình theo nhân vật, ảnh nạn nhân, nhãn giấy và cân bằng độ sáng cửa kính. Duyệt cặp ảnh, bản chạy và độ đọc ở cỡ màn hình thực.
+4. Giữ M04 đóng cho đến khi lỗi tự đi và tương tác đã được kiểm tra tay, khựng được xử lý và chủ dự án chấp thuận hình ảnh.
