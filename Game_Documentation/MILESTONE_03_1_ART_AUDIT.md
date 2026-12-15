@@ -27,10 +27,18 @@ A đủ dùng cho bản phát hành. B dùng được ở tầm chơi nhưng c�
 | Writer | C → B | 11.576 → 3.836 | Phím đơn giản đổi thành ba hàng phím vành đồng, trục cuốn và giấy có dòng chữ | Cần ký tự từng phím nếu thêm kiểm tra cận cảnh |
 | Door | C → B | 1.256 → 3.504 | Hai mặt có phào nổi, biển, tay nắm và nẹp chân | Kiểm lại độ rộng theo lối đi khi làm hoạt ảnh |
 | Parcel | C → B | 540 → 856 | Có nắp, nhãn riêng, dây ôm kiện và dấu | Dòng chữ vật lý còn tượng trưng, giữ bản chép đọc được |
-| Letter | D → C | 432 → 270 | Sửa 32 tam giác gần suy biến trên bì cũ, tạo nếp gấp và dấu sáp | Cần thể hiện bì 01 đã mở bằng dấu gãy và lớp giấy trong |
+| Letter | D → C | 432 → 270 | Sửa 32 tam giác gần suy biến trên bì cũ, tạo nếp gấp và dấu sáp | Bì đóng giữ lại trong bộ mẫu. Bản chơi dùng LetterOpen bên dưới |
 | Photo | D → C | 1.108 → 392 | Hai hình tròn thành minh họa cha con | Cần ảnh nguyên bản riêng từng hồ sơ, cân tuổi và bố cục |
 | Victim | D → C | 716 → 226 | Chân dung đơn sắc có tóc bạc, cổ áo | Thay bằng ảnh thẻ chi tiết khi khóa tạo hình |
 | Books | C → B | 4.968 → 4.500 | Tách đợt kệ, thay độ cao và màu gáy | Giảm lặp nhãn và độ thẳng hàng |
+
+## Điều chỉnh sau khi kiểm tra cận cảnh
+
+Bản a21708f còn hiển thị bì 01 nguyên dấu niêm. Bản sau chuyển màn kiểm tra sang [LetterOpen.blend](../Blender_Project/Recovery/LetterOpen.blend) và [FBX tương ứng](../Blender_Project/Recovery/Exports/LetterOpen.fbx). Đánh giá B. Nắp gập mở, góc ảnh nhô ra, dấu sáp vỡ và số 01 trên cả hai mặt. Unity đọc kích thước 0,330 × 0,268 × 0,0655 m, 1.500 tam giác, 1.944 UV ở đỉnh và 5 khe vật liệu. Bộ hình học dùng trong trò chơi khi thay riêng Letter bằng LetterOpen là 32.774 tam giác cho mỗi mẫu một bản. Mẫu đóng vẫn được lưu để đối chiếu.
+
+[Mặt trước](M031/After/Letter.png) · [Mặt sau phóng lớn](M031/After/LetterBack.png) · [Lịch trực](M031/After/Calendar.png) · [Sổ bàn giao](M031/After/Notebook.png). Hai mẫu cuối là mô hình tạm hạng C dựng bằng Unity, thay cho ảnh bì dùng chung. Mặt sau còn đơn giản và chữ giảng giải vẫn nằm ở cột phải.
+
+Bản Windows đầu tiên làm bóng giả dưới bàn thành mảng đen. So sánh [lỗi](M031/BuildShadowDefect.png) và [bản đã sửa](M031/OfficeCamera.png) từ cùng camera tại 1920 × 1080. Đây là ảnh từ camera trong bản Development không có lớp giao diện. Hình trong bảng dưới lấy từ Play Mode ở Editor, một số góc cận đặt camera bằng mã.
 
 ## Kiểm tra kỹ thuật
 

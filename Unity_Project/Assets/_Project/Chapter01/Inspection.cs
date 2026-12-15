@@ -99,10 +99,10 @@ public partial class Office {
             _=>("Sổ bàn giao","Đêm 12 tháng 11. Chưa có tin gì mới từ bến phà.","Người trực ca trước dặn để máy điện thoại thông suốt.")
         };
         if(!stage)CreateStage();
-        var key=id is "Desk" or "Calendar" or "Notebook"?"Letter":id;
+        var key=id=="Desk"?"Notebook":id=="Letter"?"LetterOpen":id;
         stage.rotation=Quaternion.identity;
         if(!exhibits.TryGetValue(key,out current)){
-            current=Model(key,0,100,0,0,1,false);
+            current=key is "Calendar" or "Notebook" ? Stationery(key) : Model(key,0,100,0,0,1,false);
             current.transform.SetParent(stage,true);
             var bounds=current.GetComponentInChildren<Renderer>().bounds;
             current.transform.position+=stage.position-bounds.center;
@@ -114,6 +114,47 @@ public partial class Office {
         turn=180;tilt=key=="Phone"?-32:-8;zoom=1;
         stage.rotation=Quaternion.Euler(tilt,turn,0);
         examine.enabled=true;FramePreview();
+    }
+    GameObject Stationery(string id){
+        bool calendar=id=="Calendar";
+        string red="7B3027",ivory="EAD8AE",gold="DFB35B";
+        var book=new GameObject(id+" preview");
+        book.transform.position=stage.position;
+        void Layer(float x,float y,float z,float w,float h,float d,string color,string map=""){
+            var part=GameObject.CreatePrimitive(PrimitiveType.Cube);
+            part.GetComponent<Collider>().enabled=false;
+            part.transform.SetParent(book.transform,false);
+            part.transform.localPosition=new Vector3(x,y,z);
+            part.transform.localScale=new Vector3(w,h,d);
+            part.GetComponent<Renderer>().sharedMaterial=Finish(color,map,.16f);
+        }
+        void Type(string label,float y,float z,float size,string color){
+            var mesh=new GameObject("Imprint").AddComponent<TextMesh>();
+            mesh.transform.SetParent(book.transform,false);
+            mesh.transform.localPosition=new Vector3(0,y,z);
+            mesh.transform.localRotation=Quaternion.Euler(0,180,0);
+            mesh.anchor=TextAnchor.MiddleCenter;
+            mesh.fontSize=96;mesh.characterSize=size/9.6f;
+            mesh.text=label;mesh.color=Hex(color);
+        }
+        if(calendar){
+            Layer(0,0,0,.55f,.76f,.04f,ivory,"Paint");
+            Layer(0,.325f,0,.56f,.11f,.052f,red);
+            Layer(0,-.207f,.021f,.41f,.006f,.001f,red);
+            Type("11   /   1998",.325f,.028f,.058f,ivory);
+            Type("12",.026f,.023f,.32f,"29201D");
+            Type("12.11.1998",-.283f,.023f,.045f,red);
+        }else{
+            Layer(0,0,0,.33f,.21f,.04f,ivory,"Paint");
+            foreach(int side in new[]{-1,1})Layer(0,0,side*.023f,.34f,.22f,.006f,red,"Cloth");
+            Layer(.16f,0,0,.028f,.22f,.054f,"472B25","Cloth");
+            Layer(0,.032f,.0265f,.204f,.064f,.001f,gold);
+            Layer(0,.032f,.0275f,.199f,.059f,.001f,red);
+            Type("VA    /    1998",.032f,.029f,.022f,gold);
+            Layer(0,-.043f,.0265f,.156f,.002f,.001f,gold);
+            Layer(-.108f,-.086f,0,.017f,.064f,.002f,"A58C45");
+        }
+        return book;
     }
     void FramePreview(){
         examine.orthographicSize=.57f/(Mathf.Min(1,examine.aspect)*zoom);

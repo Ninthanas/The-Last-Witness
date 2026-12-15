@@ -1,0 +1,19 @@
+{
+  "LetterOpen": {
+    "size": [
+      0.33,
+      0.0655,
+      0.268
+    ],
+    "tris": 1500,
+    "uv": 2858,
+    "slots": [
+      "paper",
+      "kraft",
+      "white",
+      "trim",
+      "red"
+    ],
+    "bytes": 51052
+  }
+}
