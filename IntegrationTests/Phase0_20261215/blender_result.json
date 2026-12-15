@@ -1,0 +1,112 @@
+{
+  "version": "4.5.17 LTS",
+  "original_scene": "Scene",
+  "original_file": "",
+  "objects": [
+    {
+      "name": "TLW_Connection_Test",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_TLW_TestGround",
+      "type": "MESH",
+      "location": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        4.0,
+        4.0,
+        0.0
+      ]
+    },
+    {
+      "name": "SM_TLW_ForwardMarker",
+      "type": "MESH",
+      "location": [
+        0.0,
+        -0.800000011920929,
+        0.10000000149011612
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.20000000298023224,
+        0.20000000298023224,
+        0.20000000298023224
+      ]
+    },
+    {
+      "name": "CAM_TLW_Test",
+      "type": "CAMERA",
+      "location": [
+        3.0,
+        -4.0,
+        3.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "LGT_TLW_Test",
+      "type": "LIGHT",
+      "location": [
+        1.0,
+        -2.0,
+        4.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "SM_TLW_Connection_Test.fbx",
+      "bytes": 20044
+    },
+    {
+      "name": "TLW_Connection_Test.blend",
+      "bytes": 191173
+    }
+  ]
+}

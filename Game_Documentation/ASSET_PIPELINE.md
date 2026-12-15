@@ -1,0 +1,22 @@
+# Blender → Unity asset pipeline
+Baseline đã test: Blender 4.5.17 LTS → FBX → Unity 6000.3.30f1 Built-in.
+Không thay render pipeline tự động.
+
+1. Modeling trong Blender_Project; metric, Unit Scale=1, 1 unit=1m.
+2. Đặt kích thước thực; apply rotation/scale trước export; tránh negative scale. Pivot prop ở điểm đặt hoặc bản lề phù hợp; geometry test cube có origin ở tâm (ngoại lệ đo kích thước).
+3. Tên ASCII: SM_ mesh, MAT_ material, TEX_ texture, PF_ prefab, CAM_ camera, LGT_ light; collection COL_<location>_<group>. TLW_Connection_Test là tên cube theo yêu cầu.
+4. UV không vô tình chồng nếu cần bake; normals đúng; remove geometry thừa; texture theo asset, kèm nguồn/license. Ngân sách poly/texture/LOD dựa profiling, chưa coi test primitive là ngân sách production.
+5. FBX export selected mesh only; global_scale=1, apply_unit_scale=true, apply_scale_options=FBX_SCALE_UNITS, axis_forward=-Z, axis_up=Y; bake_anim=false, add_leaf_bones=false.
+6. Unity ModelImporter: globalScale=1, useFileScale=true, bakeAxisConversion=true; static props không import animation/camera/light. Giữ .meta trong version control.
+7. Tạo material Unity phù hợp pipeline, gán vào prefab; shader Blender không được đảm bảo tự chuyển. Normal map/color-space và textures phải test riêng khi có asset.
+8. Prefab vào Assets/_Project/Prefabs; asset production Models/Materials/Textures trong cấu trúc tương đương hiện có. Third-party tách riêng. Các asset Phase 0 nằm riêng Assets/_Project/IntegrationTests.
+9. Kiểm tra bounds, UV, triangle count, pivot, orientation, vật liệu, editor và Play Mode trước tích hợp gameplay.
+
+## Mapping đã đo
+Blender Z lên → Unity Y lên; marker tại Blender -Y → Unity -Z trong cấu hình đã thử. Khi tác giả muốn mặt trước Unity +Z, dùng hướng Blender +Y theo mapping này và kiểm thử bằng marker bất đối xứng. Không đoán hướng từ cube.
+Cube 1m giữ đúng 1m; plane 4m giữ đúng 4m; material Standard render thành công.
+Scale/export/import/prefab/scene/runtime là VERIFIED cho static meshes đơn giản.
+Chưa xác minh: rigs, skinned mesh, animation, texture baking, LOD và shader phức tạp.
+
+Không chạy lại script audit vào file đã tồn tại. Mỗi lần test tạo thư mục phiên mới; so sánh bằng số đo và hash, không ghi đè production.
+

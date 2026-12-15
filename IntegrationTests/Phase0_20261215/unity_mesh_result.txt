@@ -1,0 +1,3 @@
+SM_TLW_ForwardMarker vertices=24 triangles=12 uv=24 position=(0.000, 0.100, -0.800) size=(0.200, 0.200, 0.200)
+SM_TLW_TestGround vertices=4 triangles=2 uv=4 position=(0.000, 0.000, 0.000) size=(4.000, 0.000, 4.000)
+TLW_Connection_Test vertices=24 triangles=12 uv=24 position=(0.000, 0.500, 0.000) size=(1.000, 1.000, 1.000)
