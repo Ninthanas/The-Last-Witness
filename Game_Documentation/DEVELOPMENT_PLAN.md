@@ -24,3 +24,6 @@ Chưa đặt lịch phát hành hay cam kết hiệu năng khi chưa có prototy
 Git local đã khởi tạo theo ủy quyền; ignore/attributes và hướng dẫn checkpoint/rollback đã chuẩn bị. Initial commit chờ identity hợp lệ. Phần ưu tiên Git phía trên là kế hoạch tại Phase 0.
 Milestone tiếp theo: Game Director phát triển và phê duyệt Story Bible. Không triển khai gameplay hoặc sản xuất asset trước phê duyệt.
 Rủi ro còn lại: local Git không bảo vệ mất ổ đĩa; chưa có remote/backup ngoài máy; binary lớn sẽ cần đánh giá LFS trước khi đưa vào lịch sử.
+
+## Chapter 01 • Narrative Lock
+Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapter_01 gồm 14 tài liệu. Sửa giờ thu băng, tách giờ sao sổ và bổ sung nhân chứng giao sách. Mốc kế tiếp là thử nền tảng trong cảnh riêng.

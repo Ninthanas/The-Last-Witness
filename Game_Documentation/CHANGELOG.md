@@ -17,3 +17,6 @@
 - Giữ nguồn Blender/FBX, toàn bộ Unity Assets/.meta và bằng chứng Phase 0; exclude caches/logs/builds/UserSettings/credential patterns.
 - Git LFS đã có sẵn; không cài hoặc kích hoạt dependency mới. Commit baseline chờ identity người dùng.
 - Không sửa production scene/model, package, phiên bản, pipeline hoặc input.
+
+## Chapter 01 • Narrative Lock
+Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapter_01 gồm 14 tài liệu. Sửa giờ thu băng, tách giờ sao sổ và bổ sung nhân chứng giao sách. Mốc kế tiếp là thử nền tảng trong cảnh riêng.

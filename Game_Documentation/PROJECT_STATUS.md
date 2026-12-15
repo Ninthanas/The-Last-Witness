@@ -49,3 +49,6 @@ SUCCESS: đã khởi tạo Git local tại workspace, nhánh main; không có re
 PARTIAL: baseline đang chờ user.name và user.email do người dùng cung cấp để tạo commit; không tự đặt identity.
 Đã chuẩn bị tám mẫu Narrative với trạng thái DRAFT — AWAITING CREATIVE APPROVAL. Không có nội dung canon.
 Không thay scene/model, Unity version, render pipeline hoặc Input System; không cài thêm phần mềm.
+
+## Chapter 01 • Narrative Lock
+Nhánh feature/chapter-01 từ 6df6773, origin đã cấu hình. Narrative/Chapter_01 gồm 14 tài liệu. Sửa giờ thu băng, tách giờ sao sổ và bổ sung nhân chứng giao sách. Mốc kế tiếp là thử nền tảng trong cảnh riêng.
