@@ -5,7 +5,10 @@ using System.IO;
 namespace TLW {
 [Serializable] public class PlayerProfile {
  public string name,scene,choice;
- public float sensitivity=2;
+ public float sensitivity=2, fov=62;
+ public bool positioned;
+ public Vector3 position;
+ public float yaw,pitch;
  public List<string> found=new(), verified=new(), done=new();
  public bool Add(string id){if(found.Contains(id))return false; found.Add(id); return true;}
  public bool Verify(string id){if(!found.Contains(id)||verified.Contains(id))return false; verified.Add(id);return true;}

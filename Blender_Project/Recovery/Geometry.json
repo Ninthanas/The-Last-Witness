@@ -1,0 +1,265 @@
+{
+  "Phone": {
+    "size": [
+      0.3939,
+      0.2646,
+      0.216
+    ],
+    "tris": 4790,
+    "uv": 8242,
+    "slots": [
+      "black",
+      "green",
+      "gold",
+      "ink",
+      "paper",
+      "white"
+    ],
+    "bytes": 131468
+  },
+  "Tape": {
+    "size": [
+      0.418,
+      0.2315,
+      0.2
+    ],
+    "tris": 2056,
+    "uv": 3584,
+    "slots": [
+      "ink",
+      "silver",
+      "black",
+      "glass",
+      "red",
+      "gold"
+    ],
+    "bytes": 49116
+  },
+  "Radio": {
+    "size": [
+      0.418,
+      0.2295,
+      0.2531
+    ],
+    "tris": 2328,
+    "uv": 3994,
+    "slots": [
+      "wood",
+      "gold",
+      "trim",
+      "fabric",
+      "paper",
+      "ink",
+      "red",
+      "black"
+    ],
+    "bytes": 54668
+  },
+  "Cassette": {
+    "size": [
+      0.2,
+      0.033,
+      0.128
+    ],
+    "tris": 1012,
+    "uv": 1680,
+    "slots": [
+      "ink",
+      "paper",
+      "red",
+      "black",
+      "silver",
+      "trim"
+    ],
+    "bytes": 34412
+  },
+  "Lamp": {
+    "size": [
+      0.372,
+      0.243,
+      0.644
+    ],
+    "tris": 1446,
+    "uv": 2698,
+    "slots": [
+      "gold",
+      "green",
+      "emissive"
+    ],
+    "bytes": 43660
+  },
+  "Parcel": {
+    "size": [
+      0.5767,
+      0.4128,
+      0.2914
+    ],
+    "tris": 856,
+    "uv": 1592,
+    "slots": [
+      "kraft",
+      "trim",
+      "paper",
+      "red",
+      "ink",
+      "white"
+    ],
+    "bytes": 35900
+  },
+  "Letter": {
+    "size": [
+      0.33,
+      0.022,
+      0.216
+    ],
+    "tris": 270,
+    "uv": 460,
+    "slots": [
+      "paper",
+      "kraft",
+      "white",
+      "red",
+      "trim"
+    ],
+    "bytes": 24108
+  },
+  "Photo": {
+    "size": [
+      0.308,
+      0.0395,
+      0.244
+    ],
+    "tris": 392,
+    "uv": 684,
+    "slots": [
+      "trim",
+      "paper",
+      "fabric",
+      "ink",
+      "kraft"
+    ],
+    "bytes": 26044
+  },
+  "Victim": {
+    "size": [
+      0.286,
+      0.0155,
+      0.218
+    ],
+    "tris": 226,
+    "uv": 398,
+    "slots": [
+      "paper",
+      "fabric",
+      "ink",
+      "kraft",
+      "white",
+      "trim"
+    ],
+    "bytes": 24220
+  },
+  "Door": {
+    "size": [
+      1.6,
+      0.3731,
+      2.3
+    ],
+    "tris": 3504,
+    "uv": 6348,
+    "slots": [
+      "wood",
+      "trim",
+      "gold",
+      "ink"
+    ],
+    "bytes": 67580
+  },
+  "Desk": {
+    "size": [
+      3.0,
+      1.0755,
+      0.902
+    ],
+    "tris": 3632,
+    "uv": 6776,
+    "slots": [
+      "wood",
+      "trim",
+      "gold",
+      "leather"
+    ],
+    "bytes": 72060
+  },
+  "Chair": {
+    "size": [
+      0.528,
+      0.5369,
+      0.9642
+    ],
+    "tris": 928,
+    "uv": 1646,
+    "slots": [
+      "wood",
+      "leather",
+      "trim",
+      "gold"
+    ],
+    "bytes": 35020
+  },
+  "Files": {
+    "size": [
+      0.78,
+      0.7329,
+      1.692
+    ],
+    "tris": 1768,
+    "uv": 3192,
+    "slots": [
+      "steel",
+      "black",
+      "ink",
+      "gold",
+      "paper",
+      "silver"
+    ],
+    "bytes": 47676
+  },
+  "Books": {
+    "size": [
+      0.966,
+      0.454,
+      2.0
+    ],
+    "tris": 4500,
+    "uv": 8208,
+    "slots": [
+      "trim",
+      "wood",
+      "red",
+      "gold",
+      "green",
+      "steel",
+      "leather"
+    ],
+    "bytes": 81916
+  },
+  "Writer": {
+    "size": [
+      0.62,
+      0.392,
+      0.4237
+    ],
+    "tris": 3836,
+    "uv": 6500,
+    "slots": [
+      "ink",
+      "steel",
+      "trim",
+      "paper",
+      "black",
+      "silver",
+      "gold"
+    ],
+    "bytes": 85564
+  }
+}
