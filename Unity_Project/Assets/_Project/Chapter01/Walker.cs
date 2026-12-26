@@ -6,7 +6,10 @@ public sealed class Walker : MonoBehaviour {
     public Transform eye;
     CharacterController motor;
     float pitch;
-    int unlockFrame;
+    int lookSamplesToSkip;
+    bool forwardHeld,backHeld,leftHeld,rightHeld;
+    Collider focusCollider;
+    OfficeTarget focusTarget;
     bool waitingForRelease;
     public bool HasControl {get; private set;}
     public bool Moving {get; private set;}
@@ -26,7 +29,9 @@ public sealed class Walker : MonoBehaviour {
         HasControl=active;
         Moving=false;
         waitingForRelease=true;
-        unlockFrame=Time.frameCount+2;
+        forwardHeld=backHeld=leftHeld=rightHeld=false;
+        // Cursor lock can arrive several frames after Control. Count actual input samples.
+        lookSamplesToSkip=2;
     }
 
     public void Place(Vector3 position,float yaw,float look){
@@ -37,14 +42,27 @@ public sealed class Walker : MonoBehaviour {
         motor.enabled=true;
     }
 
+    bool ReadDirection(KeyCode key,ref bool accepted){
+        if(!Input.GetKey(key)){
+            accepted=false;
+            return false;
+        }
+        // During recovery DriveKeys must see every physical key, even opposite pairs.
+        if(waitingForRelease)return true;
+        // A held state restored by focus alone cannot start a new movement.
+        if(!accepted)accepted=Input.GetKeyDown(key);
+        return accepted;
+    }
+
     public void Tick(float sensitivity){
         if(!HasControl || !Application.isFocused || Cursor.lockState!=CursorLockMode.Locked){
             Moving=false;
             return;
         }
         Vector2 look=new Vector2(Input.GetAxisRaw("Mouse X"),Input.GetAxisRaw("Mouse Y"));
-        DriveKeys(Input.GetKey(KeyCode.W),Input.GetKey(KeyCode.S),
-                  Input.GetKey(KeyCode.A),Input.GetKey(KeyCode.D),look*sensitivity,Time.deltaTime);
+        DriveKeys(ReadDirection(KeyCode.W,ref forwardHeld),ReadDirection(KeyCode.S,ref backHeld),
+                  ReadDirection(KeyCode.A,ref leftHeld),ReadDirection(KeyCode.D,ref rightHeld),
+                  look*sensitivity,Time.deltaTime);
     }
 
     public void DriveKeys(bool forward,bool back,bool left,bool right,Vector2 look,float dt){
@@ -58,9 +76,12 @@ public sealed class Walker : MonoBehaviour {
     }
 
     void Look(Vector2 delta){
-        if(Time.frameCount<unlockFrame)return;
-        transform.Rotate(0,delta.x,0);
-        pitch=Mathf.Clamp(pitch-delta.y,-82,82);
+        if(lookSamplesToSkip>0){lookSamplesToSkip--;return;}
+        if(delta.x!=0)transform.Rotate(0,delta.x,0);
+        if(delta.y==0)return;
+        float nextPitch=Mathf.Clamp(pitch-delta.y,-82,82);
+        if(nextPitch==pitch)return;
+        pitch=nextPitch;
         eye.localRotation=Quaternion.Euler(pitch,0,0);
     }
 
@@ -85,8 +106,13 @@ public sealed class Walker : MonoBehaviour {
         if(!HasControl)return null;
         // The closest solid surface owns the ray, including non-interactive occluders.
         if(!Physics.Raycast(eye.position,eye.forward,out var hit,2.5f,Physics.DefaultRaycastLayers,QueryTriggerInteraction.Ignore))return null;
-        var target=hit.collider.GetComponentInParent<OfficeTarget>();
-        return target ? target.Id : null;
+        // Office targets are bound once. Still raycast every frame for distance and occlusion.
+        var collider=hit.collider;
+        if(collider!=focusCollider){
+            focusCollider=collider;
+            focusTarget=collider.GetComponentInParent<OfficeTarget>();
+        }
+        return focusTarget ? focusTarget.Id : null;
     }
 }
 }

@@ -28,6 +28,7 @@ public partial class Office:MonoBehaviour {
     public bool woman,paused;
     bool valid;
     float elapsed,foot,fov=60;
+    int focusChangeFrame=-1;
     string[] order={"Memory","Door","Parcel","Letter","Cassette","Tape","Phone"};
     string[] goals={"","Kiểm tra cửa phòng.","Nhìn xuống và nhặt kiện hàng.","[I]  Mở lại phong bì 01.","[I]  Xem lại băng cassette.","Quay lại bàn • Bật máy cassette.","Nhấc điện thoại.",""};
     string[] Evidence(int s)=>new[]{"C01-E001","C01-E003","C01-E002","C01-E004"}.Take(s>=7?4:s>=5?3:s>=4?2:s>=3?1:0).ToArray();
@@ -51,6 +52,8 @@ public partial class Office:MonoBehaviour {
         data=JsonUtility.FromJson<CaseData>(source.text);
         script=JsonUtility.FromJson<ScriptBook>(scriptBook.text).lines.GroupBy(c=>c.group).ToDictionary(g=>g.Key,g=>g.ToArray());
         sens=PlayerPrefs.GetFloat("TLW.look",2);fov=PlayerPrefs.GetFloat("TLW.fov",60);
+        if(!(sens>=.4f&&sens<=6))sens=2;
+        if(!(fov>=50&&fov<=85))fov=60;
  Box("Floor",0,-.1f,0,8,.2f,10,"685142");
  foreach(int i in new[]{-1,1}){
  Box("Wall",4*i,1.8f,0,.2f,3.6f,10,"56605A");
@@ -88,6 +91,7 @@ public partial class Office:MonoBehaviour {
         Cursor.visible=!walking;
     }
     void OnApplicationFocus(bool active){
+        focusChangeFrame=Time.frameCount;
         if(!walker)return;
         if(!active&&state=="walk"){Set("journal");return;}
         if(!active&&IsFilm)paused=true;
@@ -117,8 +121,11 @@ public partial class Office:MonoBehaviour {
         catch(System.Exception ex){saveError="Không thể lưu hồ sơ. Kiểm tra ổ đĩa và thử lại.";Debug.LogWarning(ex.GetType().Name);}
     }
     void SaveSettings(){
-        PlayerPrefs.SetFloat("TLW.look",sens);PlayerPrefs.SetFloat("TLW.fov",fov);
-        PlayerPrefs.Save();
+        // Journal progress still saves below. Flush preferences only after a change.
+        if(PlayerPrefs.GetFloat("TLW.look",2)!=sens||PlayerPrefs.GetFloat("TLW.fov",60)!=fov){
+            PlayerPrefs.SetFloat("TLW.look",sens);PlayerPrefs.SetFloat("TLW.fov",fov);
+            PlayerPrefs.Save();
+        }
         view.fieldOfView=fov;
         if(state=="journal")Persist();
         else if(state=="settings"&&valid){
@@ -176,6 +183,11 @@ public partial class Office:MonoBehaviour {
         SaveStep();
     }
     void Update(){
+        // Alt+Tab must not also close the journal opened by the focus callback.
+        if(!Application.isFocused||Time.frameCount==focusChangeFrame){
+            if(!Application.isFocused&&state=="walk")Set("journal");
+            return;
+        }
         if(state=="walk"&&step>=2&&door.transform.rotation!=opened){
             door.transform.rotation=Quaternion.RotateTowards(door.transform.rotation,opened,Time.deltaTime*170);
             if(step==2&&door.transform.rotation==opened)parcelHit.enabled=true;
@@ -186,7 +198,7 @@ public partial class Office:MonoBehaviour {
             if(Input.GetKeyDown(KeyCode.Space))paused=!paused;
             if(!paused&&(elapsed>=lines[index].seconds||Input.GetKeyDown(KeyCode.Return)))Advance();
         }else if(state=="walk"){
-            if(!Application.isFocused||Input.GetKeyDown(KeyCode.Tab)||Input.GetKeyDown(KeyCode.Escape)||Cursor.lockState!=CursorLockMode.Locked){Set("journal");return;}
+            if(Input.GetKeyDown(KeyCode.Tab)||Input.GetKeyDown(KeyCode.Escape)||Cursor.lockState!=CursorLockMode.Locked){Set("journal");return;}
             if(Input.GetKeyDown(KeyCode.I)&&ResumeItem())return;
             walker.Tick(sens);
             focus=walker.Focus();
