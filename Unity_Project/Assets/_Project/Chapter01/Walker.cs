@@ -42,10 +42,26 @@ public sealed class Walker : MonoBehaviour {
             Moving=false;
             return;
         }
-        Vector2 move=new Vector2((Input.GetKey(KeyCode.D)?1:0)-(Input.GetKey(KeyCode.A)?1:0),
-                                 (Input.GetKey(KeyCode.W)?1:0)-(Input.GetKey(KeyCode.S)?1:0));
         Vector2 look=new Vector2(Input.GetAxisRaw("Mouse X"),Input.GetAxisRaw("Mouse Y"));
-        Drive(move,look*sensitivity,Time.deltaTime);
+        DriveKeys(Input.GetKey(KeyCode.W),Input.GetKey(KeyCode.S),
+                  Input.GetKey(KeyCode.A),Input.GetKey(KeyCode.D),look*sensitivity,Time.deltaTime);
+    }
+
+    public void DriveKeys(bool forward,bool back,bool left,bool right,Vector2 look,float dt){
+        // Opposite keys cancel in the vector but neither has been released.
+        if(waitingForRelease&&(forward||back||left||right)){
+            Moving=false;
+            if(HasControl)Look(look);
+            return;
+        }
+        Drive(new Vector2((right?1:0)-(left?1:0),(forward?1:0)-(back?1:0)),look,dt);
+    }
+
+    void Look(Vector2 delta){
+        if(Time.frameCount<unlockFrame)return;
+        transform.Rotate(0,delta.x,0);
+        pitch=Mathf.Clamp(pitch-delta.y,-82,82);
+        eye.localRotation=Quaternion.Euler(pitch,0,0);
     }
 
     // Use the same input path for deterministic frame-rate and state tests.
@@ -56,11 +72,7 @@ public sealed class Walker : MonoBehaviour {
             if(move.sqrMagnitude==0)waitingForRelease=false;
             move=Vector2.zero;
         }
-        if(Time.frameCount>=unlockFrame){
-            transform.Rotate(0,look.x,0);
-            pitch=Mathf.Clamp(pitch-look.y,-82,82);
-            eye.localRotation=Quaternion.Euler(pitch,0,0);
-        }
+        Look(look);
         // Flat office floor. No gravity integration against decorative seams while idle.
         if(move.sqrMagnitude==0)return;
         var before=transform.position;

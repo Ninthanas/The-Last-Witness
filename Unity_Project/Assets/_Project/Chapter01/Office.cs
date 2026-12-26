@@ -16,6 +16,7 @@ public partial class Office:MonoBehaviour {
     Walker walker;
     Camera view;
     GameObject parcel,door;
+    Collider parcelHit;
     Quaternion shut,opened;
     Entry open;
     string reply,saveError;
@@ -28,7 +29,7 @@ public partial class Office:MonoBehaviour {
     bool valid;
     float elapsed,foot,fov=60;
     string[] order={"Memory","Door","Parcel","Letter","Cassette","Tape","Phone"};
-    string[] goals={"","Kiểm tra cửa phòng.","Nhìn xuống và nhặt kiện hàng.","Mở phong bì 01.","Đọc nhãn băng.","Quay lại bàn • Bật máy cassette.","Nhấc điện thoại.",""};
+    string[] goals={"","Kiểm tra cửa phòng.","Nhìn xuống và nhặt kiện hàng.","[I]  Mở lại phong bì 01.","[I]  Xem lại băng cassette.","Quay lại bàn • Bật máy cassette.","Nhấc điện thoại.",""};
     string[] Evidence(int s)=>new[]{"C01-E001","C01-E003","C01-E002","C01-E004"}.Take(s>=7?4:s>=5?3:s>=4?2:s>=3?1:0).ToArray();
 
     PlayerProfile ReadSave(){
@@ -58,6 +59,7 @@ public partial class Office:MonoBehaviour {
  foreach(int i in new[]{-1,1})Box("Wall",2.4f*i,1.8f,3,3.2f,3.6f,.15f,"52605C");
 
         Interior();
+        parcelHit=parcel.GetComponentInChildren<Collider>();
         shut=door.transform.rotation;opened=Quaternion.AngleAxis(-90,Vector3.up)*shut;
         walker=new GameObject("Investigator").AddComponent<Walker>();
         view=Camera.main;
@@ -149,6 +151,7 @@ public partial class Office:MonoBehaviour {
         if(step<2||restoring)door.transform.rotation=step<2?shut:opened;
         door.GetComponentInChildren<Collider>().enabled=step<2;
         parcel.SetActive(step==2);
+        parcelHit.enabled=step==2&&door.transform.rotation==opened;
         if(step==0){Play("memory");return;}
         if(step==7){Set("title");return;}
         if(step==3||step==4){View(step==3?"Letter":"Cassette");return;}
@@ -173,21 +176,25 @@ public partial class Office:MonoBehaviour {
         SaveStep();
     }
     void Update(){
-        if(step>=2&&door.transform.rotation!=opened)door.transform.rotation=Quaternion.RotateTowards(door.transform.rotation,opened,Time.deltaTime*170);
+        if(state=="walk"&&step>=2&&door.transform.rotation!=opened){
+            door.transform.rotation=Quaternion.RotateTowards(door.transform.rotation,opened,Time.deltaTime*170);
+            if(step==2&&door.transform.rotation==opened)parcelHit.enabled=true;
+        }
         if(!paused)elapsed+=Time.deltaTime;
         if(state=="stamp"&&elapsed>1.1f)Resume();
         else if(IsFilm){
             if(Input.GetKeyDown(KeyCode.Space))paused=!paused;
             if(!paused&&(elapsed>=lines[index].seconds||Input.GetKeyDown(KeyCode.Return)))Advance();
         }else if(state=="walk"){
-            if(Input.GetKeyDown(KeyCode.Tab)||Input.GetKeyDown(KeyCode.Escape)||Cursor.lockState!=CursorLockMode.Locked){Set("journal");return;}
+            if(!Application.isFocused||Input.GetKeyDown(KeyCode.Tab)||Input.GetKeyDown(KeyCode.Escape)||Cursor.lockState!=CursorLockMode.Locked){Set("journal");return;}
+            if(Input.GetKeyDown(KeyCode.I)&&ResumeItem())return;
             walker.Tick(sens);
             focus=walker.Focus();
             prompt=Prompt(focus);
             if(walker.Moving&&Time.time>foot){Fx("foot");foot=Time.time+.45f;}
             if(prompt!=null&&Input.GetKeyDown(KeyCode.E))Act(focus);
         }else if(state=="inspect")InspectInput();
-        else if(Input.GetKeyDown(KeyCode.Escape)){
+        else if(Input.GetKeyDown(KeyCode.Escape)||(state=="journal"&&Input.GetKeyDown(KeyCode.Tab))){
             if(state=="journal")CloseJournal();
             else if(state=="review")Set("journal");
             else if(state=="note")Set("walk");

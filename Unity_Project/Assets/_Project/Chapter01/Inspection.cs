@@ -23,11 +23,10 @@ public partial class Office {
     }
 
     string Prompt(string id){
-        if(step==3)return "Mở lại phong bì 01";
-        if(step==4)return "Xem lại băng cassette";
+
         return id switch {
             "Door" when step==1=>"Mở cửa",
-            "Parcel" when step==2=>"Kiểm tra kiện hàng",
+            "Parcel" when step==2&&parcelHit.enabled=>"Kiểm tra kiện hàng",
             "Tape" when step==5=>"Phát băng cassette",
             "Phone" when step==6=>"Nhấc điện thoại",
             "Tape"=>"Xem máy cassette", "Phone"=>"Xem điện thoại",
@@ -36,9 +35,13 @@ public partial class Office {
             "Writer"=>"Xem máy chữ", _=>null
         };
     }
+    public bool ResumeItem(){
+        if(state!="walk"||(step!=3&&step!=4))return false;
+        View(order[step]);
+        return true;
+    }
     public void Act(string id){
         if(state!="walk"||Prompt(id)==null)return;
-        if(step==3||step==4){View(order[step]);return;}
         if(id=="Radio"){reply=id;Set("note");Fx("paper");return;}
         if(id=="Door"){Fx("door");SaveStep();return;}
         if(id=="Tape"&&step==5){Fx("insert");Play("tape");return;}
@@ -47,7 +50,7 @@ public partial class Office {
     }
     void Review(Entry e){
         open=e;
-        reviewText=e.id=="Phone"?string.Join("\n",script["call"].Select(x=>woman&&x.female.Length>0?x.female:x.vi)):
+        reviewText=e.id=="Phone"?string.Join("\n",script["call"].Select(x=>woman&&!string.IsNullOrEmpty(x.female)?x.female:x.vi)):
             e.id=="Tape"&&step<6?"Đừng nghe nếu vẫn còn tin cha mình.":e.Text(profile);
         Set("review");
     }
