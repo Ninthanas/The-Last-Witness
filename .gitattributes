@@ -19,3 +19,11 @@
 *.mp3 binary
 *.mp4 binary
 *.mov binary
+
+# M03.2 protected Chapter 01 checkpoint
+# Preserve historical source bytes and existing line endings.
+Game_Documentation/Narrative/Chapter_01/CHAPTER_01_GAMEPLAY_WALKTHROUGH.md -text !eol whitespace=cr-at-eol
+Game_Documentation/Narrative/Chapter_01/CHAPTER_01_PUZZLES.md -text !eol whitespace=cr-at-eol
+Unity_Project/Assets/_Project/Chapter01/Inspection.cs -text !eol whitespace=cr-at-eol
+Unity_Project/Assets/_Project/Chapter01/Office.cs -text !eol whitespace=cr-at-eol
+Unity_Project/Assets/_Project/Chapter01/Walker.cs -text !eol whitespace=cr-at-eol
