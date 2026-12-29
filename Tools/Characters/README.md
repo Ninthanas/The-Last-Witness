@@ -1,3 +1,5 @@
+**Update:** A separate 22-bone V4 rig and six test actions are now available. For the recommended animated workflow, see [RIGGING_README.md](RIGGING_README.md). The static workflow below is retained as fallback only.
+
 # Detective V4 — Hạ Minh Nguyệt / Chapter 01
 
 The scene already supports selecting Hạ Minh Phong or Hạ Minh Nguyệt. This integration replaces **only the female selection preview geometry**, using the approved V4 appearance, while leaving the male character and first-person gameplay logic intact. Without the converted FBX, the scene keeps its existing female proxy model.
