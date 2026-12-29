@@ -157,6 +157,7 @@ namespace TLW
                 foreach (string side in new[] { "L", "R" })
                     P(n + "Fore" + side).SetParent(P(n + "Arm" + side), true);
             }
+            AttachDetectiveV4Preview();
             P("Index").SetParent(P("TrietForeR"), true);
             P("Umbrella").SetParent(P("Khai"), true);
             P("Title").SetParent(P("Rhyme"), true);
