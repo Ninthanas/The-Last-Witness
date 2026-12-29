@@ -1,0 +1,199 @@
+DANH MỤC TẤT CẢ HÌNH ẢNH - DỰ ÁN: MƯỜI ĐÊM KHÔNG TRĂNG
+========================================================
+Tổng số file ảnh: 62 file PNG (đã bao gồm ảnh gốc tải lên, bản chốt & toàn bộ bản nháp)
+
+CẤU TRÚC THƯ MỤC:
+  01_NhanVat_ChinhThuc/            : Bộ turnaround gốc + Master Sheet (Main Nam/Nữ) & 4 nhân vật phụ (14 ảnh)
+  02_CanhQuay_Va_BoiCanh_Chinh/    : Shot 1–10 Chương 1, ảnh cận cảnh macro & bối cảnh Ch.5–Ch.10 (19 ảnh)
+  03_ThietKe_PhongNgu_Ch1_BanChot/ : Bộ 4 hạng mục phòng ngủ tầng 2 bản chốt (7 ảnh)
+  04_DaoCu_Va_MatBang_BoSung/      : Các bảng đạo cụ & sơ đồ mặt bằng độc đáo bổ sung (4 ảnh)
+  05_BanNhap_TruocDo/              : Các bản nháp tạo hình, cảnh quay & góc phòng trước đó (18 ảnh)
+
+CHI TIẾT TỪNG FILE:
+-----------------------------------------------------------------------------------------------
+[01_NhanVat_ChinhThuc/Main_Nam_REF01A/01_FRONT.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,631.3 KB | Tên gốc: 01_FRONT.png
+  Nội dung: Main Nam 1m83 - T-pose chính diện (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nam_REF01A/02_LEFT_PROFILE.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,417.1 KB | Tên gốc: 02_LEFT_PROFILE.png
+  Nội dung: Main Nam 1m83 - T-pose nghiêng trái (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nam_REF01A/03_FRONT_THREE_QUARTER.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,578.2 KB | Tên gốc: 03_FRONT_THREE_QUARTER.png
+  Nội dung: Main Nam 1m83 - T-pose góc 3/4 (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nam_REF01A/04_BACK.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,168.5 KB | Tên gốc: 04_BACK.png
+  Nội dung: Main Nam 1m83 - T-pose sau lưng (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nam_REF01A/REF01A_Main_Nam_Master_Sheet.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,856.0 KB | Tên gốc: c68eb235.png
+  Nội dung: Main Nam REF-01A - Bảng tạo hình chính thức (toàn thân + cận mặt)
+[01_NhanVat_ChinhThuc/Main_Nu_REF01B/01_FRONT_2.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,093.2 KB | Tên gốc: 01_FRONT_2.png
+  Nội dung: Main Nữ 1m69 - T-pose chính diện (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nu_REF01B/02_LEFT_PROFILE_2.png]
+  Kích thước: 1024x1536 px | Dung lượng: 952.8 KB | Tên gốc: 02_LEFT_PROFILE_2.png
+  Nội dung: Main Nữ 1m69 - T-pose nghiêng trái (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nu_REF01B/03_FRONT_THREE_QUARTER_2.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,093.5 KB | Tên gốc: 03_FRONT_THREE_QUARTER_2.png
+  Nội dung: Main Nữ 1m69 - T-pose góc 3/4 (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nu_REF01B/04_BACK_2.png]
+  Kích thước: 1024x1536 px | Dung lượng: 1,430.9 KB | Tên gốc: 04_BACK_2.png
+  Nội dung: Main Nữ 1m69 - T-pose sau lưng (ảnh gốc người dùng)
+[01_NhanVat_ChinhThuc/Main_Nu_REF01B/REF01B_Main_Nu_Master_Sheet.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,935.8 KB | Tên gốc: e6b73a53.png
+  Nội dung: Main Nữ REF-01B - Bảng tạo hình chính thức (toàn thân + cận mặt)
+[01_NhanVat_ChinhThuc/NhanVatPhu/REF02_HoangMinhTriet_HungThu_Ch1.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,850.0 KB | Tên gốc: ed6f81db.png
+  Nội dung: Hoàng Minh Triết - Kèm cận cảnh vết đỏ ngón trỏ phải
+[01_NhanVat_ChinhThuc/NhanVatPhu/REF03_TruongDon_DangQuocHung.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,914.4 KB | Tên gốc: 09a97804.png
+  Nội dung: Trưởng đồn Đặng Quốc Hùng
+[01_NhanVat_ChinhThuc/NhanVatPhu/REF04_BaTu_GiupViec.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,899.3 KB | Tên gốc: 55d7d7c3.png
+  Nội dung: Bà Tư - Người giúp việc nhà họ Hoàng
+[01_NhanVat_ChinhThuc/NhanVatPhu/REF05_TranVanKhai_ThuVien.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,804.8 KB | Tên gốc: de4f55dd.png
+  Nội dung: Trần Văn Khải - Quản thủ thư viện cầm ô trong suốt
+[02_CanhQuay_Va_BoiCanh_Chinh/Cac_Chuong_Sau/BoiCanh_SanMieuCo_MainNam_Khai.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,201.1 KB | Tên gốc: watermarked_img_7972739028311867058.png
+  Nội dung: Bối cảnh sân miếu cổ dưới mưa (Main Nam cầm mảnh gỗ & Khải)
+[02_CanhQuay_Va_BoiCanh_Chinh/Cac_Chuong_Sau/Ch05_ThuVienCo_CangSuong_MainNu_Khai.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,106.7 KB | Tên gốc: 8874efaa.png
+  Nội dung: Nội thất thư viện cổ Cảng Sương (Main Nữ & Khải)
+[02_CanhQuay_Va_BoiCanh_Chinh/Cac_Chuong_Sau/Ch06_RuongMuoi_CangSuong_MainNam.png]
+  Kích thước: 1529x640 px | Dung lượng: 1,744.9 KB | Tên gốc: 08cc23df.png
+  Nội dung: Chương 6 - Ruộng muối không dấu chân (Main Nam)
+[02_CanhQuay_Va_BoiCanh_Chinh/Cac_Chuong_Sau/Ch08_GiengDaCo_SauMieu_MainNu.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,443.4 KB | Tên gốc: c6eb4d91.png
+  Nội dung: Chương 8 - Giếng đá cổ sau miếu (Main Nữ)
+[02_CanhQuay_Va_BoiCanh_Chinh/Cac_Chuong_Sau/Ch10_DinhHaiDang_MainNam_Hung.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,319.4 KB | Tên gốc: c09e550b.png
+  Nội dung: Chương 10 - Đỉnh ngọn hải đăng bỏ hoang (Main Nam & Hùng)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot01_ToanCanh_CangSuong.png]
+  Kích thước: 1529x640 px | Dung lượng: 1,769.9 KB | Tên gốc: d0fdb482.png
+  Nội dung: Shot 1 - Toàn cảnh thị trấn Cảng Sương & hải đăng tắt đèn
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot02_CongNhaHoHoang_MainNam.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,387.8 KB | Tên gốc: watermarked_img_16196565179696338699.png
+  Nội dung: Shot 2 (Bản Nam chính thức) - Xuống xe dưới mưa gặp Trưởng đồn Hùng
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot02_CongNhaHoHoang_MainNu.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,422.3 KB | Tên gốc: watermarked_img_15663934695823425623.png
+  Nội dung: Shot 2 (Bản Nữ chính thức) - Gập ô đen gặp Trưởng đồn Hùng
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot03_HanhLangTang2_MainNu.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,075.0 KB | Tên gốc: 82a80d88.png
+  Nội dung: Shot 3 - Hành lang gỗ tầng 2 (Main Nữ, Triết & Bà Tư)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot04_PhongNguKhoaTrai_MainNam.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,011.8 KB | Tên gốc: watermarked_img_13715817454582135255.png
+  Nội dung: Shot 4 - Mở cửa phòng ngủ khóa trái (Main Nam, Hùng, ông Tấn)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot05A_Macro_ChotCua_KinhLup.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,181.5 KB | Tên gốc: watermarked_img_7806165096239643114.png
+  Nội dung: Shot 5A - Soi vết xước chốt cửa sắt bằng kính lúp
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot05B_PhongTam_HoiNuoc_MainNam.png]
+  Kích thước: 1529x640 px | Dung lượng: 1,964.9 KB | Tên gốc: a738c1ab.png
+  Nội dung: Shot 5B - Phòng tắm đọng hơi nước (Main Nam đeo găng y tế)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot05C_Macro_QuetXaPhong_Guong.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,084.7 KB | Tên gốc: watermarked_img_10078696772815876019.png
+  Nội dung: Shot 5C - Ngón tay quẹt chữ xà phòng trên mặt gương mờ
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot05D_Macro_ManhGo_So09.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,129.2 KB | Tên gốc: watermarked_img_12106953167529851875.png
+  Nội dung: Shot 5D - Mảnh gỗ tàu cũ mục khắc số 09
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot06_PhongKhach_PhaMeTin_MainNu.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,015.3 KB | Tên gốc: watermarked_img_805671220926785360.png
+  Nội dung: Shot 6 - Phòng khách tầng 1 (Main Nữ, Triết & Bà Tư)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot07_Macro_TayPhaiTriet_VetDo.png]
+  Kích thước: 1529x640 px | Dung lượng: 1,875.6 KB | Tên gốc: watermarked_img_14561158521723564956.png
+  Nội dung: Shot 7 - Cận cảnh tay phải Hoàng Minh Triết (vết đỏ dây câu)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot08_TaiHienDenTrang_DayCauChotCua.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,107.7 KB | Tên gốc: watermarked_img_10009786242543286226.png
+  Nội dung: Shot 8 - Tái hiện đen trắng dây câu kéo chốt cửa từ khe trên
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot09_CaoTrao_MatNaRoiXuong_MainNam.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,138.4 KB | Tên gốc: b4a0dc4a.png
+  Nội dung: Shot 9 - Cao trào đối chất phòng khách (Main Nam, Triết, Hùng)
+[02_CanhQuay_Va_BoiCanh_Chinh/Chuong_01/Ch01_Shot10_CongSatDuoiMua_MainNu_Khai.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,428.4 KB | Tên gốc: dc86799c.png
+  Nội dung: Shot 10 - Kết chương cổng sắt dưới mưa (Main Nữ & Khải)
+[03_ThietKe_PhongNgu_Ch1_BanChot/01_AnhTongThe_PhongNguTang2.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,460.1 KB | Tên gốc: c9720b04.png
+  Nội dung: 1. Ảnh tổng thể phòng ngủ tầng 2 nhìn từ cửa chính
+[03_ThietKe_PhongNgu_Ch1_BanChot/02A_GocCao_34_TuGocTran.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,467.5 KB | Tên gốc: 9de6deca.png
+  Nội dung: 2A. Góc cao 3/4 nhìn chéo xuống toàn bộ phòng
+[03_ThietKe_PhongNgu_Ch1_BanChot/02B_GocDoiDien_TuPhongTam.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,604.9 KB | Tên gốc: ed4ca9e9.png
+  Nội dung: 2B. Góc đối diện nhìn về cửa chính đóng chốt & tủ gương
+[03_ThietKe_PhongNgu_Ch1_BanChot/03A_BangDaoCu_NoiThat_VatChung.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,061.3 KB | Tên gốc: e5c591ca.png
+  Nội dung: 3A. Bảng đạo cụ A (ghế gỗ, gỗ 09, lọ thuốc + giấy, đèn ngủ)
+[03_ThietKe_PhongNgu_Ch1_BanChot/03B_BangDaoCu_PhongTam_DoNghe.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,023.2 KB | Tên gốc: dc920ca5.png
+  Nội dung: 3B. Bảng đạo cụ B (bồn rửa, mặt cắt dây câu, đèn pin, găng + sổ tay)
+[03_ThietKe_PhongNgu_Ch1_BanChot/03C_Macro_VetXuoc_ChotCua_Clue01.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,315.8 KB | Tên gốc: e1597bc2.png
+  Nội dung: 3C. Macro vết xước kim loại mảnh trên tay gạt chốt cửa
+[03_ThietKe_PhongNgu_Ch1_BanChot/04_SoDoMatBang_2D_So1Den9.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,287.9 KB | Tên gốc: 69849b62.png
+  Nội dung: 4. Sơ đồ mặt bằng kỹ thuật 2D đánh số 1–9
+[04_DaoCu_Va_MatBang_BoSung/Bang_4_NoiThat_TuGuong_Ghe_Den_ChotCua.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,311.8 KB | Tên gốc: 674a09ef.png
+  Nội dung: Bảng 4 nội thất phòng ngủ (tủ gương cổ, ghế, đèn + tủ đầu giường, chốt cửa)
+[04_DaoCu_Va_MatBang_BoSung/Bang_6_VatChung_GomDayCau_XaPhong_NhanNgoc.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,726.7 KB | Tên gốc: ec804fe6.png
+  Nội dung: Bảng 6 vật chứng (gỗ 09, bài vè, lọ thuốc, cuộn dây câu, xà phòng, nhẫn ngọc)
+[04_DaoCu_Va_MatBang_BoSung/SoDoMatBang_2D_PhienBan_CoHanhLang.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,537.0 KB | Tên gốc: 45daf4c9.png
+  Nội dung: Sơ đồ mặt bằng 2D phiên bản có hành lang ngoài (số 9) & vùng ánh sáng
+[04_DaoCu_Va_MatBang_BoSung/SoDoMatBang_2D_PhienBan_ToiGian.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,573.9 KB | Tên gốc: f64074ef.png
+  Nội dung: Sơ đồ mặt bằng 2D phiên bản tối giản
+[05_BanNhap_TruocDo/NhanVat_Va_Shot_Cu/Draft_MainNam_MangTo_GangDa.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,829.0 KB | Tên gốc: 7baa5076.png
+  Nội dung: Bản nháp đầu Main Nam (măng tô cổ đứng, găng da đen)
+[05_BanNhap_TruocDo/NhanVat_Va_Shot_Cu/Draft_MainNu_XanhNavy_CoLo.png]
+  Kích thước: 864x1152 px | Dung lượng: 1,639.9 KB | Tên gốc: 4354a378.png
+  Nội dung: Bản nháp đầu Main Nữ (trench coat xanh navy, tóc buộc thấp)
+[05_BanNhap_TruocDo/NhanVat_Va_Shot_Cu/Draft_PhongNguTang2_BanDau.png]
+  Kích thước: 1529x640 px | Dung lượng: 1,874.6 KB | Tên gốc: 03bdf2dd.png
+  Nội dung: Bản nháp đầu bối cảnh phòng ngủ tầng 2 trống
+[05_BanNhap_TruocDo/NhanVat_Va_Shot_Cu/Draft_Shot02_MainNam_Cu.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,218.1 KB | Tên gốc: 5052f457.png
+  Nội dung: Bản nháp đầu Shot 2 Main Nam
+[05_BanNhap_TruocDo/NhanVat_Va_Shot_Cu/Draft_Shot02_MainNu_Cu.png]
+  Kích thước: 1529x640 px | Dung lượng: 2,153.8 KB | Tên gốc: 8ae08cbc.png
+  Nội dung: Bản nháp đầu Shot 2 Main Nữ
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_BangDaoCuA_01.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,641.6 KB | Tên gốc: aa4fa5a1.png
+  Nội dung: Bản nháp bảng đạo cụ A (lần 1)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_BangDaoCuA_02.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,854.7 KB | Tên gốc: 50106577.png
+  Nội dung: Bản nháp bảng đạo cụ A (lần 2)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_BangDaoCuB_01.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,577.9 KB | Tên gốc: d86f521f.png
+  Nội dung: Bản nháp bảng đạo cụ B (lần 1)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_BangDaoCuB_02.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,781.1 KB | Tên gốc: ce1f9765.png
+  Nội dung: Bản nháp bảng đạo cụ B (lần 2)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_AnhTongThe_01.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,258.3 KB | Tên gốc: 6bfec5f6.png
+  Nội dung: Bản nháp ảnh tổng thể phòng ngủ (lần 1)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_AnhTongThe_02.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,364.5 KB | Tên gốc: d4b96c17.png
+  Nội dung: Bản nháp ảnh tổng thể phòng ngủ (lần 2 - rất sát bản chốt 01)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocCao34_01.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,325.5 KB | Tên gốc: 8d3ac7d9.png
+  Nội dung: Bản nháp góc cao 3/4 (lần 1)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocCaoDoiDienCua.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,078.3 KB | Tên gốc: d4fc3fca.png
+  Nội dung: Bản nháp góc cao đối diện cửa chính
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocCheoTuCua.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,996.2 KB | Tên gốc: 2f1a19a7.png
+  Nội dung: Bản nháp góc chéo từ cửa chính
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocChinhDienCao.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,919.2 KB | Tên gốc: 331423dd.png
+  Nội dung: Bản nháp góc chính diện hơi cao
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocDoiDien_01.png]
+  Kích thước: 1344x756 px | Dung lượng: 1,975.8 KB | Tên gốc: c7726a03.png
+  Nội dung: Bản nháp góc đối diện phòng ngủ (lần 1)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocDoiDien_02.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,126.0 KB | Tên gốc: 1224fdec.png
+  Nội dung: Bản nháp góc đối diện phòng ngủ (lần 2)
+[05_BanNhap_TruocDo/PhongNgu_CacPhienBanKhac/Draft_PhongNgu_GocDoiDien_03.png]
+  Kích thước: 1344x756 px | Dung lượng: 2,341.0 KB | Tên gốc: 12fd4ad8.png
+  Nội dung: Bản nháp góc đối diện phòng ngủ (lần 3)

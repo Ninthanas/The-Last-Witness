@@ -1,0 +1,55 @@
+[porch]
+H|bow|{Cậu/Cô} từ thành phố xuống nhanh thật. Đường đèo sương muối thế này, tôi cứ tưởng phải sáng mai mới tới nơi.
+M|paper|Đơn yêu cầu ghi rõ tính chất khẩn cấp. Ông giải thích đi — tờ giấy này xuất hiện từ khi nào?
+H|look|Mới vài hôm nay thôi. Dân ở đây gọi là bài vè Mười Đêm Không Trăng. Chuyện mê tín từ ba chục năm trước, chẳng hiểu ai rảnh rỗi lôi ra dán khắp miếu cổ.
+M||Và nạn nhân chết đúng theo câu đầu tiên?
+H|sigh|Ông Hoàng Văn Tấn, 68 tuổi. Sống một mình với bà giúp việc. Tối nay cháu trai ông ấy ghé thăm, gọi mãi không mở cửa, phá khóa xông vào thì thấy ông ấy đã tắt thở.
+H||{Cậu/Cô} nghe tôi khuyên một câu: ở Cảng Sương này, có những chuyện quy trình trên thành phố không giải thích nổi đâu.
+M||Quy trình không giải thích được thì gọi là thiếu bằng chứng, không phải ma quỷ. Dẫn tôi lên phòng nạn nhân.
+[room]
+B|pray|Trời phật ơi... Cán bộ nhìn lên gương kìa! Lúc cậu Triết phá cửa vào, mặt gương vẫn trong veo. Vậy mà chỉ một lát sau, dòng chữ đó cứ thế hiện dần lên... "Đêm một khóa cửa, bóng ngồi trong gương." Đúng là oan hồn về đòi mạng rồi!
+T||Bà Tư, bà bình tĩnh đi... Xin lỗi {anh/chị}. Bác tôi vốn có bệnh tim, nhưng tối nay thật sự quá kỳ lạ. Cửa phòng khóa chốt trong, cửa sổ cũng cài chặt hết.
+H|fold|Pháp y xã vừa xem qua. Không có vết thương ngoài da, không có dấu hiệu giằng co. Khả năng cao là ông ấy lên cơn đau tim vì quá hoảng sợ. Nếu {cậu/cô} thấy ổn thì sáng mai tôi cho làm thủ tục khép hồ sơ.
+M|glove|Chưa ai được phép đụng vào bất cứ thứ gì. Tất cả ra ngoài, trừ Trưởng đồn.
+[clue_01_lock]
+M|lock|Chốt gài kim loại bị gãy phần ốc khi phá cửa... nhưng mặt dưới tay gạt lại có một vết xước mảnh, rất mới. Vết xước này không phải do lực đạp cửa tạo ra.
+[clue_02_steam]
+M|steam|Gạch men vẫn còn đọng hơi nước. Vòi nước nóng vừa được mở không lâu trước khi chúng tôi tới.
+[clue_03_mirror]
+M|wipe|Không phải phấn, cũng không phải sáp. Có mùi kiềm nhẹ... là xà phòng.
+[clue_04_wood]
+M|shard|Mảnh gỗ tàu cũ, ngâm nước biển lâu năm. Tại sao một người giàu như ông Tấn lại giấu thứ mục nát này sau khung gương?
+[tea]
+B|tea|Cán bộ... trên đó có đúng là...
+M||Không có oan hồn nào cả.
+[retry]
+B||Cái đó thì liên quan gì tới chữ hiện trên gương!
+[debunk]
+M|explain|Ai đó đã viết sẵn dòng chữ lên gương bằng dung dịch xà phòng pha loãng. Khi khô, nó hoàn toàn trong suốt, mắt thường không thấy được.
+M||Chỉ cần mở vòi nước nóng trong phòng tắm để hơi ẩm bay ra, hơi nước sẽ bám mờ khắp mặt gương, trừ chỗ có lớp xà phòng. Dòng chữ hiện ra là hiện tượng vật lý, không phải phép thuật.
+B||Vậy... vậy ai lại làm chuyện thất đức đó? Còn cánh cửa khóa từ bên trong thì sao? Chẳng lẽ ông chủ tự viết rồi tự khóa cửa?
+M|question|Anh Triết. Lúc anh phá cửa xông vào, anh có bước vào phòng tắm không?
+T|cup|Không ạ. Tôi thấy bác gục trên ghế thì hoảng quá, chỉ kịp lay bác gọi cấp cứu rồi chạy xuống bảo bà Tư gọi bác Hùng. Tôi còn chẳng để ý cửa phòng tắm mở hay đóng.
+M||Lúc anh phá cửa, chốt cửa đang gài chặt?
+T|twitch|Vâng. Tôi phải dùng vai húc hai lần chốt mới bung ra.
+M|finger|Anh rất quan tâm đến bác mình. Nhưng anh có chắc... anh không hề chạm vào chốt cửa đó từ bên ngoài không?
+T||{Anh/Chị} nói đùa sao? Cửa khóa chốt bên trong, làm sao tôi chạm vào từ bên ngoài được?
+M||Bằng một sợi dây câu cá mảnh.
+H||Dây câu?
+M|theory|Khe hở phía trên cánh cửa gỗ cũ này rộng gần nửa phân. Anh biết bác mình bị bệnh tim, nên đã tráo thuốc trợ tim của ông ấy từ trước.
+M||Tối nay anh vào phòng, mở sẵn vòi nước nóng trong phòng tắm để dòng chữ trên gương từ từ hiện lên — tạo cú sốc khiến ông ấy lên cơn đau tim ngay trên ghế.
+T||Đó chỉ là suy đoán của {anh/chị} thôi. Chốt cửa thì sao?
+M|line|Trước khi khép cửa rời đi, anh luồn sợi dây câu mảnh qua khe cửa trên, vòng qua tay gạt chốt kim loại. Ra ngoài hành lang, anh kéo mạnh dây để chốt tự sập xuống, rồi giật mạnh một đầu rút sợi dây ra. Sợi dây mảnh đến mức để lại một vết xước kim loại mới tinh dưới tay gạt...
+M|step|...và để kéo được chốt cửa gỗ nặng như vậy bằng dây câu, sợi dây đã cứa một đường đỏ mảnh ngay trên đốt ngón trỏ tay phải của anh. Đưa tay phải ra đây, Hoàng Minh Triết.
+T|reveal|Quả nhiên... người trên thành phố có khác. Nhìn một cái là ra ngay.
+B|recoil|Cậu Triết! Sao cậu lại giết bác mình?! Ông ấy nuôi cậu từ nhỏ mà!
+T|anger|Nuôi tôi? Ông ta giữ khư khư đống tài sản bẩn thỉu suốt ba mươi năm, tôi làm ăn thua lỗ cầu xin một đồng cũng không cho! Ông ta xứng đáng chết từ đêm con tàu đó chìm rồi!
+H|arrest|Đủ rồi! Đừng nói nhảm nữa!
+T|confession|Này điều tra viên... {anh/chị} tưởng tôi tự nghĩ ra trò xà phòng với bài vè đó à? Không đâu. Tuần trước, có người đã nhét tờ giấy hướng dẫn chi tiết từng bước vào khe cửa nhà tôi. Nó chỉ mới là đêm thứ nhất thôi...
+H|escort|Giải nó ra xe ngay!
+[gate]
+K|salute|Chào điều tra viên. Tôi là Trần Văn Khải, quản thủ thư viện thị trấn. Nghe tin nhà họ Hoàng có chuyện nên tôi ghé qua xem có giúp được gì không.
+M|pocket|Chuyện xong rồi. Hung thủ đã bị bắt.
+K|nod|Nhanh thật. Người dân ở đây cả đời sợ bóng sợ gió, cuối cùng cũng có người đủ tỉnh táo để nhìn thẳng vào sự thật. Nếu những ngày tới {anh/chị} cần tra cứu tài liệu cũ về Cảng Sương... thư viện của tôi luôn mở cửa.
+M||"Những ngày tới"? Anh nghĩ sẽ còn vụ khác?
+K|turn|Bài vè có mười câu, điều tra viên ạ. Mà sương muối ở Cảng Sương... mới chỉ bắt đầu rơi thôi. Chúc {anh/chị} ngủ ngon.
