@@ -11,6 +11,34 @@ namespace TLW
         const string StaticV4Resource = "DemMot/Detective_V4_GameReady";
         const float FemaleHeight = 1.69f;
 
+        DetectiveV4IdlePlayback femaleMotion;
+        Transform femaleActor;
+        bool shadowMode;
+
+        void LateUpdate()
+        {
+            if (!femaleMotion || !woman || step == Step.Cast) return;
+            if (!Free)
+            {
+                if (femaleActor.gameObject.activeSelf) femaleActor.gameObject.SetActive(false);
+                return;
+            }
+            if (!shadowMode)
+            {
+                foreach (var mesh in femaleMotion.GetComponentsInChildren<Renderer>(true))
+                    mesh.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.ShadowsOnly;
+                shadowMode = true;
+            }
+            Vector3 v = body.velocity;
+            v.y = 0;
+            bool moving = grounded && !released && Application.isFocused &&
+                          Time.unscaledTime >= blurUntil && v.sqrMagnitude > .01f;
+            Quaternion facing = moving ? Quaternion.LookRotation(v) : Quaternion.Euler(0, yaw, 0);
+            femaleActor.SetPositionAndRotation(body.transform.position, facing * Quaternion.Euler(0,180,0));
+            if (!femaleActor.gameObject.activeSelf) femaleActor.gameObject.SetActive(true);
+            femaleMotion.SetWalking(moving);
+        }
+
         void AttachDetectiveV4Preview()
         {
             GameObject prefab = Resources.Load<GameObject>(RiggedV4Resource);
@@ -48,9 +76,12 @@ namespace TLW
                 }
                 // Existing first-person controller owns camera and movement; animation never applies root motion.
                 animator.applyRootMotion = false;
-                animator.cullingMode = AnimatorCullingMode.CullUpdateTransforms;
+                animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
                 var playback = visual.AddComponent<DetectiveV4IdlePlayback>();
-                playback.Setup(animator, idle);
+                var walk = Array.Find(clips, c => c.name.EndsWith("TLW_Walk", StringComparison.OrdinalIgnoreCase));
+                playback.Setup(animator, idle, walk);
+                femaleMotion = playback;
+                femaleActor = anchor;
             }
             foreach (Renderer renderer in original) if (renderer) renderer.enabled = false;
         }
